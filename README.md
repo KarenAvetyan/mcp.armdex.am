@@ -53,6 +53,8 @@ claude mcp add --transport http armdex https://mcp.armdex.am/mcp
 - Rank Armenia's banks by assets, loans and net profit at the last quarter end.
 - Which companies paid the most tax in Armenia this year, and which of them are listed on the exchange?
 - What does an employee with a gross salary of AMD 400,000 take home?
+- What is the average salary in IT, and how much did it grow in a year?
+- What did bread and petrol cost in 2010, and what do they cost now?
 
 ## Tools
 
@@ -68,7 +70,7 @@ claude mcp add --transport http armdex https://mcp.armdex.am/mcp
 | `get_market_day` | Every security of one market on one day |
 | `get_market_monthly` | Trades and value traded per market and month since May 2019 |
 | `get_bond_payments` | Coupon and maturity dates of all bonds |
-| `get_dividends` | Dividends per share, read from issuers' documents (not complete) |
+| `get_dividends` | Dividends per share and the years without one, read from issuers' documents (not complete) |
 | `get_issuer_disclosures` | Issuers' news and documents, with links |
 | `get_investor_calendar` | The exchange's calendar of issuers' events |
 | `get_government_auctions` | Government bond auctions and their results |
@@ -92,6 +94,7 @@ claude mcp add --transport http armdex https://mcp.armdex.am/mcp
 | `get_repo_turnover` | The whole repo market |
 | `get_interbank_turnover` | Loans between banks |
 | `get_cba_statistics` | Inflation, GDP, home prices, bank rates, public debt, the state budget and more |
+| `get_armstat_statistics` | Average wages by month, industry and region, unemployment, monthly economic activity, industrial output, and retail prices of 77 goods and services (Armstat) |
 
 ### Banks, companies and funds
 
@@ -128,6 +131,7 @@ The server also offers five skills, for apps that support them: `armenian-market
 | [Armenia Securities Exchange (AMX)](https://amx.am/en) | Prices, security terms, issuers, auctions, repo deals |
 | [Central Bank of Armenia](https://www.cba.am/) | Exchange rates, policy rates, yield curves, statistics |
 | [Ministry of Finance](https://minfin.am/) | Public debt, state budget |
+| [Statistical Committee (Armstat)](https://armstat.am/en/) | Wages, employment, economic activity, industry, retail prices |
 | [State Revenue Committee](https://src.am/) | Largest taxpayers |
 | [Central Depository of Armenia](https://cda.am/) | Pension fund prices |
 | Banks' own reports and announcements | Bank financials, credit ratings |
@@ -141,5 +145,5 @@ Found a wrong figure or a tool that fails? [Open an issue](https://github.com/Ka
 ## Good to know
 
 - Armdex does not give investment or tax advice. The calculators' tax rules are for individuals resident in Armenia.
-- Armdex is not affiliated with AMX, the Central Bank, the Ministry of Finance, the State Revenue Committee or the Central Depository.
+- Armdex is not affiliated with AMX, the Central Bank, the Ministry of Finance, the Statistical Committee, the State Revenue Committee or the Central Depository.
 - The server logs tool calls and their arguments, not your conversation: [privacy policy](https://armdex.am/en/privacy/). Use of the service: [terms](https://armdex.am/en/terms/).
