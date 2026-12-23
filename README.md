@@ -101,6 +101,7 @@ claude mcp add --transport http armdex https://mcp.armdex.am/mcp
 | Tool | Gives |
 |---|---|
 | `get_bank_financials` | Banks' main figures from their own reports (not complete) |
+| `get_company_financials` | Main figures of the other companies with bonds, from their own reports (not complete) |
 | `get_banking_system` | Totals and ratios of all banks together |
 | `get_credit_ratings` | Fitch's, Moody's and S&P's ratings of Armenia and its banks, as announced by the Ministry of Finance and the banks (not complete) |
 | `get_top_taxpayers` | The 1,000 largest taxpayers each quarter since 2018 |
@@ -128,7 +129,7 @@ The server also offers five skills, for apps that support them: `armenian-market
 
 | Source | Data |
 |---|---|
-| [Armenia Securities Exchange (AMX)](https://amx.am/en) | Prices, security terms, issuers, auctions, repo deals |
+| [Armenia Stock Exchange (AMX)](https://amx.am/en) | Prices, security terms, issuers, auctions, repo deals |
 | [Central Bank of Armenia](https://www.cba.am/) | Exchange rates, policy rates, yield curves, statistics |
 | [Ministry of Finance](https://minfin.am/) | Public debt, state budget |
 | [Statistical Committee (Armstat)](https://armstat.am/en/) | Wages, employment, economic activity, industry, retail prices |
