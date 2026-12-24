@@ -63,10 +63,11 @@ claude mcp add --transport http armdex https://mcp.armdex.am/mcp
 | Tool | Gives |
 |---|---|
 | `search_securities` | Securities by ISIN, ticker, name or issuer, with filters |
-| `get_security` | One security's terms, coupon dates, issuer and major shareholders |
+| `get_security` | One security's terms, coupon dates, issuer and major shareholders; for bonds also what their final terms and prospectuses say, AMX's values they contradict, and warnings |
 | `compare_securities` | Terms and prices of many securities in one call |
 | `get_latest_eod_quote` | The newest end-of-day price and yield |
 | `get_quote_history` | Daily history of one security, about the last 12 months; for shares also month-end prices since 2020 |
+| `get_negotiated_deals` | Negotiated (off-book) deals one by one |
 | `get_market_day` | Every security of one market on one day |
 | `get_market_monthly` | Trades and value traded per market and month since May 2019 |
 | `get_bond_payments` | Coupon and maturity dates of all bonds |
