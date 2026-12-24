@@ -66,7 +66,7 @@ claude mcp add --transport http armdex https://mcp.armdex.am/mcp
 | `get_security` | One security's terms, coupon dates, issuer and major shareholders |
 | `compare_securities` | Terms and prices of many securities in one call |
 | `get_latest_eod_quote` | The newest end-of-day price and yield |
-| `get_quote_history` | Daily history of one security, about the last 12 months |
+| `get_quote_history` | Daily history of one security, about the last 12 months; for shares also month-end prices since 2020 |
 | `get_market_day` | Every security of one market on one day |
 | `get_market_monthly` | Trades and value traded per market and month since May 2019 |
 | `get_bond_payments` | Coupon and maturity dates of all bonds |
@@ -113,7 +113,7 @@ claude mcp add --transport http armdex https://mcp.armdex.am/mcp
 |---|---|
 | `calculate_bond` | A bond's yield, price, accrued interest and payments, before and after tax |
 | `compare_bonds_with_deposits` | Bonds against bank deposits of the same term, after tax |
-| `calculate_share_return` | A share's total return with dividends |
+| `calculate_share_return` | A share's total return with dividends, for purchases since 2020 |
 | `calculate_net_salary` | Net salary from gross, or gross from net |
 | `calculate_loan` | Loan and mortgage payments, effective rate and early repayment |
 
